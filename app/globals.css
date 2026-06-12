@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Color Tokens */
+  --color-primary: #2e3092;
+  --color-secondary: #4b0809;
+  --color-white: #ffffff;
+
+  /* Backward-compatible aliases */
+  --color-academy-navy: var(--color-primary);
+  --color-academy-gold: var(--color-secondary);
+
+  /* Unique Neon Glow Effect */
+  --shadow-neon: 0 0 10px rgba(75, 8, 9, 0.35), 0 0 20px rgba(75, 8, 9, 0.2);
+
+  /* Professional Animations */
+  --keyframes-fade-in: {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  };
+  --animation-fade-in: fade-in 0.8s ease-out forwards;
+}
+
+/* Reset and Global Styles */
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Scrollbar styling for a premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #ffffff;
+}
+::-webkit-scrollbar-thumb {
+  background: #2e3092;
+  border-radius: 10px;
+}
