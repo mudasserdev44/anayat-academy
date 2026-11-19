@@ -7,15 +7,27 @@ import { useState, useEffect } from 'react';
 // Temporary Local Records (Baad mein isay API/Database se connect kar sakte hain)
 const studentRecords: Record<string, { name: string; course: string; date: string; status: string }> = {
   "AA-2026-001": {
-    name: "Ali Khan",
+    name: "Muhammad Hassan",
     course: "Full-Stack Web Development",
-    date: "October 15, 2026",
+    date: "November 20, 2026",
     status: "Verified & Authentic"
   },
   "AA-2026-002": {
-    name: "Ayesha Ahmed",
-    course: "Graphic Design & UI/UX",
-    date: "October 18, 2026",
+    name: "Fatima Bilal",
+    course: "Basic Computer Course with Python",
+    date: "November 20, 2026",
+    status: "Verified & Authentic"
+  },
+  "AA-2026-003": {
+    name: "Mohid Bilal",
+    course: "Basic Computer Course with Python",
+    date: "November 20, 2026",
+    status: "Verified & Authentic"
+  },
+  "AA-2026-004": {
+    name: "Muhammad Hassan",
+    course: "Basic Computer Course with graphics",
+    date: "November 20, 2026",
     status: "Verified & Authentic"
   }
 };
