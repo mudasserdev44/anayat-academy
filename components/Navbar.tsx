@@ -12,6 +12,7 @@ export default function Navbar() {
     { name: 'Home', href: '/' },
     { name: 'Courses', href: '/courses' },
     { name: 'Team', href: '/team' },
+    { name: 'Gallery', href: '/gallery' },
     { name: 'About Us', href: '/about' },
     { name: 'Contact', href: '/contact' },
   ];
