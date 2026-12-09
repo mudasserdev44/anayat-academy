@@ -10,7 +10,10 @@ export const metadata: Metadata = {
 
   description:
     'Anayat Academy offers computer courses, web development, programming, MERN Stack, JavaScript and IT training. Learn professional skills from Syed Mudasser Anayat.',
-
+  applicationName: "Anayat Academy",
+  icons: {
+    icon: "/icon.png",
+  },
 
   keywords: [
     'Anayat Academy',
@@ -23,7 +26,12 @@ export const metadata: Metadata = {
     'Programming Academy',
     'Online Learning',
     'Syed Mudasser Anayat',
-    'Best Computer Academy'
+    'Best Computer Academy',
+    'Best Academy Near Me',
+    'Best O/A Levels Academy',
+    'Best Academy near central park',
+    'Best academy near palm city society',
+    'Best academy in lahore'
   ],
 
 
